@@ -1,4 +1,7 @@
 const KO = {
+  "Client web & app maintenance": "고객사 웹·앱 유지보수",
+  "API development & maintenance": "API 개발·유지보수 전반",
+  "Admin system migration to Flask": "관리자 시스템 Flask 이전",
   "Maintained a cross-border shopping API integrated with Rakuten (Japan)": "일본 라쿠텐 연동 해외직구 API 수정",
   "Handled API fixes and maintenance across client projects": "고객사 API 수정·유지보수 전반 담당",
   "Web & app maintenance": "웹·앱 유지보수",

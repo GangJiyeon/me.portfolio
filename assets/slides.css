@@ -641,3 +641,13 @@ body,button{font-family:Pretendard,Arial,sans-serif}
 .wcard-facts div:nth-child(2) dd{color:#303238;font-weight:600}
 @media(min-width:761px){.wallet-head{margin-bottom:48px}.wcard-shot{height:150px}}
 .wcard-shot img[src*="hair-transfer"]{object-position:center top}
+/* keep experience inside one screen on shorter viewports */
+@media(min-width:761px) and (max-height:880px){
+.experience .rt-canvas{padding-top:56px!important;padding-bottom:56px!important}
+.rt-route{gap:10px;padding:0}
+.rt-card{padding:13px 18px 12px}
+.rt-card h3{margin:7px 0 5px;font-size:16px}
+.rt-card .exp-bullets{margin-bottom:4px}
+.rt-card .exp-bullets li{font-size:12px;line-height:1.55;margin-bottom:2px}
+.rt-chip{padding:4px 10px;font-size:10px}
+.rt-dot{top:20px}}
