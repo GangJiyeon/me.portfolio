@@ -1,14 +1,10 @@
-﻿# portfolio_jy
+# Jiyeon Kang — Portfolio
 
-English portfolio project pages for Kang Jiyeon (Sally).
+AI applications and backend systems, with a growing focus on life science.
 
-- index.html: NutriSnap
-- boa.html: BOA
-- mapk.html: MAPK
+- `index.html`: profile, professional experience, and selected projects.
+- `nutrisnap.html`: data preparation, model evaluation, and ONNX inference serving.
+- `boa.html`: authentication backend and AI hair-synthesis pipeline; frontend ownership is separate.
+- `mapk.html`: scientific simulation and agent-evaluation project, currently in planning.
 
-Open any HTML file directly in a browser. No build or installation is required.
-Each page contains its own CSS and inline SVG illustrations.
-Pretendard loads from a CDN; an internet connection is required for the web font.
-
-Screenshots, live demos, and verification artifacts can be added when available.
-MAPK planned components are explicitly distinguished from completed work.
+Open any HTML file directly in a browser; no build is required. Each page keeps its existing CSS and inline SVG illustrations. Pretendard loads from a CDN. Implemented work, planned work, and current integration boundaries are described separately.

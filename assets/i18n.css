@@ -1,0 +1,18 @@
+.language-switch{position:fixed;top:18px;right:22px;z-index:1000;display:flex;gap:3px;padding:4px;border:1px solid #c5d9fa80;border-radius:24px;background:#ffffffd9;backdrop-filter:blur(14px);box-shadow:0 3px 16px #30323808;font-family:Pretendard,Arial,sans-serif}
+.language-switch button{appearance:none;border:0;background:transparent;border-radius:18px;padding:7px 11px;font:500 11px/1.2 Pretendard,Arial,sans-serif;color:#747780;cursor:pointer}
+.language-switch button[aria-pressed=true]{background:#4976ef;color:white}
+.language-switch button:focus-visible{outline:2px solid #4976ef;outline-offset:2px}
+.slide-header{padding-right:115px}
+html[lang=ko] .cover-panel h1{font-size:clamp(64px,10.5vw,168px);letter-spacing:-.04em}
+html[lang=ko] .about-intro p,html[lang=ko] .project-summary,html[lang=ko] .experience-list p{word-break:keep-all;overflow-wrap:break-word}
+html[lang=ko] .cover-summary{letter-spacing:0}
+@media(max-width:760px){.language-switch{top:12px;right:12px}.language-switch button{padding:6px 9px}.slide-header{padding-right:100px}html[lang=ko] .cover-panel h1{font-size:12vw}}
+
+/* Restrained butter-yellow accents; the blue/white palette stays dominant. */
+:root{--butter:#FFF1B5}
+.cover-sticker{background:var(--butter);color:#4976ef}
+.cover .star-b{color:var(--butter)}
+.experience-list article:first-child .timeline-dot{background:var(--butter);border-color:#d5c777}
+html[lang=ko] .cover-panel h1{font-size:clamp(80px,12.5vw,200px);letter-spacing:-.065em}
+@media(max-width:1100px){html[lang=ko] .cover-panel h1{font-size:12.5vw}}
+@media(max-width:760px){html[lang=ko] .cover-panel h1{font-size:14vw}}
