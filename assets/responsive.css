@@ -1,0 +1,9 @@
+/* Mobile fixes only (loaded at max-width: 760px). Keeps the desktop design;
+   restores mobile rules that later unscoped rules in slides.css override. */
+
+/* Projects: cards stack in normal flow instead of a fixed-height wallet */
+.wallet-head { margin-bottom: 30px; }
+.wallet { height: auto; }
+.wallet-cards { position: static; clip-path: none; }
+.wcard,
+.wcard:hover { transform: none; width: 100%; max-width: 340px; }
