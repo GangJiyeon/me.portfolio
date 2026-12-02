@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BOA · Jiyeon Kang</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<style>
+:root{--p:#d94a7a;--band:#e2789b;--ink:#222;--muted:#666;--bg:#f6f5f5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;word-break:keep-all}
+p,h1,h2,h3,h4,ul{margin:0}ul{padding:0;list-style:none}a{color:inherit}
+.wrap{width:min(1000px,100%);margin:auto;padding:0 30px;position:relative}
+.c{text-align:center}
+.eb{font-size:15px;font-weight:700;color:var(--p)}
+.ttl{font-size:30px;font-weight:700;letter-spacing:-.8px;margin-top:8px;line-height:1.4}
+.ttl em{font-style:normal;color:var(--p)}
+.ttl mark{background:var(--p);color:#fff;padding:0 4px}
+.txt{font-size:14.5px;line-height:1.85;color:var(--muted);margin-top:16px}
+.txt b{color:var(--ink)}
+.dots{display:flex;flex-direction:column;align-items:center;gap:7px;margin:34px 0}
+.dots i{width:5px;height:5px;border-radius:50%;background:#e9a9bd}
+.white .eb,.white .ttl,.white .txt,.white .txt b{color:#fff}
+.white .ttl em{color:#fff}
+.white .dots i{background:rgba(255,255,255,.7)}
+/* top */
+.back{position:absolute;top:20px;left:30px;font-size:13px;color:var(--muted);text-decoration:none}
+.top{padding:70px 0 0}
+.logo{font-size:64px;font-weight:800;letter-spacing:-2px;color:var(--p);line-height:1}
+.logo-sub{font-size:13px;letter-spacing:2px;font-weight:700;color:#999;margin-top:8px}
+/* split cards */
+.split{position:relative;margin-top:40px}
+.split::before{content:"";position:absolute;left:0;right:0;bottom:0;top:52%;background:var(--band)}
+.cards{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border-radius:22px;padding:30px 24px 26px;box-shadow:0 10px 30px rgba(0,0,0,.06);display:flex;flex-direction:column}
+.card .lab{font-size:13px;font-weight:800;letter-spacing:.3px}
+.card h3{font-size:20px;color:var(--p);margin-top:2px}
+.card .src{font-size:11.5px;color:#999;margin-top:4px}
+.card .vis{flex:1;display:flex;align-items:center;justify-content:center;margin:22px 0}
+.card .vis.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;align-items:end}
+.card .vis.trio img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
+.card .vis.trio small{display:block;text-align:center;font-size:11px;color:#999;margin-top:4px}
+.card .vis.trio .on small{color:var(--p);font-weight:700}
+.card .vis img.one{width:62%;aspect-ratio:3/4;object-fit:cover}
+.card p{font-size:13.5px;line-height:1.8;color:var(--muted);text-align:center}
+.card p b{color:var(--p)}
+/* band */
+.band{background:var(--band);padding:10px 0 90px}
+.chev{display:flex;flex-direction:column;align-items:center;gap:5px;padding:26px 0 18px}
+.chev i{width:4px;height:4px;border-radius:50%;background:rgba(255,255,255,.8)}
+.chev svg{margin-top:2px}
+.blk{margin-top:90px}
+/* big white card */
+.big{background:#fff;border-radius:22px;padding:34px 34px;margin-top:34px;display:grid;grid-template-columns:1fr auto 330px;gap:26px;align-items:center}
+.quad{display:grid;grid-template-columns:1fr 1fr;position:relative}
+.quad::before{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:1px dashed #ddd}
+.quad::after{content:"";position:absolute;top:50%;left:0;right:0;border-top:1px dashed #ddd}
+.quad .dot{position:absolute;left:50%;top:50%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#f6b5c9;box-shadow:0 0 0 4px #fde8ef;z-index:1}
+.q{padding:4px 20px 22px}
+.q:nth-child(n+3){padding-top:22px;padding-bottom:4px}
+.q h4{font-size:14px;color:var(--p);margin-bottom:10px}.q h4 small{color:#999;font-weight:600;font-size:12px;margin-left:4px}
+.q li{font-size:13px;line-height:1.7;color:#444;padding-left:12px;position:relative}
+.q li::before{content:"•";position:absolute;left:0;color:#999}
+.q li b{color:var(--ink)}
+.go{width:26px;height:26px;border-radius:50%;background:var(--band);color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tile{background:#f4f4f4;border-radius:14px;padding:14px 14px 0;overflow:hidden;display:flex;flex-direction:column}
+.tile h5{font-size:13.5px;margin:0;line-height:1.4}
+.tile img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center 30%;margin-top:10px;display:block}
+.tile.num{padding-bottom:16px;justify-content:space-between;min-height:150px}
+.tile.num b{font-size:34px;color:var(--p);letter-spacing:-1px}
+.tile.num span{font-size:12px;color:var(--muted);line-height:1.5}
+.note{font-size:11.5px;color:#999;margin-top:14px;grid-column:1/-1;line-height:1.6}
+.dia{grid-column:1/-1;border-top:1px solid #eee;padding-top:22px}
+.dia h4{font-size:14px;color:var(--p);margin-bottom:12px}
+.dia .sv{overflow-x:auto}
+.dia svg{display:block;width:100%;min-width:700px;height:auto;font-family:Pretendard,sans-serif}
+.dia .ti{font-size:13px;font-weight:600}.dia .su{font-size:11.5px;fill:#6a5d63}.dia .lane{font-size:10px;font-weight:650;letter-spacing:.8px;fill:#8a7a81}.dia .lbl{font-size:11px;fill:#6a5d63}
+.dia .srv rect{fill:#fff5f8;stroke:#f3c3d3}.dia .srv .ti{fill:#c23a69}
+.dia .web rect{fill:#f4f1fb;stroke:#d8cdee}.dia .web .ti{fill:#7a62a8}
+.dia .ai rect{fill:#fff3ec;stroke:#e39a76;stroke-width:1.5}.dia .ai .ti{fill:#d56337}
+.dia .key rect{fill:#fde8ef;stroke:#d94a7a;stroke-width:1.5}.dia .key .ti{fill:#c23a69}
+.dia .arr{fill:none;stroke:#e2aabd;stroke-width:1.3}.dia marker path{fill:#e2aabd}
+/* end */
+.end{padding:80px 0 60px}
+details{background:#fff;border-radius:16px;padding:18px 24px;margin-top:12px}
+summary{cursor:pointer;font-size:15px;font-weight:700;color:var(--p);list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;font-weight:400;color:#999}
+details[open] summary::after{content:"–"}
+.nl li{display:grid;grid-template-columns:130px 1fr;gap:16px;padding:12px 0;border-top:1px solid #eee;font-size:13.5px;line-height:1.75;color:#555}
+.nl{margin-top:12px}.nl h4{font-size:14px}.nl span{display:block}.nl .k{color:var(--p);font-weight:600}
+.diag2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}.diag2 img{width:100%;display:block}
+.diag2 figcaption{font-size:12px;color:#888;margin-top:6px}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin-top:30px;font-size:13px}.links a{color:var(--p)}
+.foot{text-align:center;font-size:12px;color:#999;margin-top:26px}
+@media(max-width:820px){.cards{grid-template-columns:1fr}.split::before{top:70%}.big{grid-template-columns:1fr}.go{transform:rotate(90deg);justify-self:center}.quad{grid-template-columns:1fr}.quad::before,.quad::after,.quad .dot{display:none}.q{padding:10px 0!important}.ttl{font-size:24px}.nl li{grid-template-columns:1fr;gap:4px}.diag2{grid-template-columns:1fr}}
+</style></head><body>
+<a class="back" href="index.html#work">← 홈으로</a>
+
+<section class="top"><div class="wrap c">
+ <p class="logo">BOA</p><p class="logo-sub">BEAUTY OPTIMIZATION ANALYSIS</p>
+ <div class="dots"><i></i><i></i><i></i></div>
+ <p class="eb">Overview</p>
+ <h2 class="ttl">자르기 전에, 사기 전에 <mark>먼저</mark> 확인</h2>
+ <p class="txt">BOA = <b>얼굴·피부 기반 맞춤 뷰티 키오스크</b><br>
+ 피부 분석, 화장품 추천, 얼굴형·헤어 추천, <b>AI 헤어 합성</b>, <b>메이크업 미리보기</b>를 한 번에<br>
+ 4인 캡스톤 팀(2026.09 — 11)에서 <b>헤어 합성 · 메이크업 · 회원·개인정보</b> 담당</p>
+ <div class="dots"><i></i><i></i><i></i></div>
+ <p class="eb">My Part</p>
+ <h2 class="ttl">내가 맡은 <em>세 가지</em></h2>
+ <p class="txt">얼굴 사진을 다루는 서비스라 <b>AI 결과 품질</b>과 <b>개인정보</b>가 핵심 문제</p>
+</div>
+<div class="split"><div class="wrap cards">
+ <div class="card"><p class="lab">PART 1 · HAIR</p><h3>AI 헤어 합성</h3><p class="src">Gemini · OpenCV · MediaPipe</p>
+  <div class="vis trio"><div><img src="assets/boa/hair-original.jpg" alt="원본"><small>원본</small></div><div class="on"><img src="assets/boa/hair-synth.jpg" alt="합성"><small>AI 1회</small></div><div><img src="assets/boa/hair-ash.jpg" alt="컬러"><small>컬러 ₩0</small></div></div>
+  <p>스타일당 <b>AI 호출 1회(≈₩100)</b>,<br>앞뒤 검사로 <b>원본 얼굴 유지</b>,<br>32색 컬러는 <b>브라우저에서 ₩0</b></p></div>
+ <div class="card"><p class="lab">PART 2 · MAKEUP</p><h3>메이크업 스튜디오</h3><p class="src">Canvas · Web Worker</p>
+  <div class="vis"><img class="one" src="assets/boa/mk-outdoor.jpg" alt="메이크업"></div>
+  <p>생성 AI 없이 <b>브라우저 픽셀 연산</b>,<br>피부톤·얼굴형 맞춤 룩,<br><b>슬라이더 즉시 반영</b></p></div>
+ <div class="card"><p class="lab">PART 3 · ACCOUNT</p><h3>회원·개인정보</h3><p class="src">FastAPI · PostgreSQL · JWT</p>
+  <div class="vis"><svg viewBox="0 0 120 120" width="120" height="120"><circle cx="60" cy="60" r="52" fill="#fde8ef"/><rect x="38" y="54" width="44" height="34" rx="6" fill="#e2789b"/><path d="M46 54V44a14 14 0 0 1 28 0v10" fill="none" stroke="#e2789b" stroke-width="6" stroke-linecap="round"/><circle cx="60" cy="69" r="5" fill="#fff"/><rect x="58" y="70" width="4" height="9" rx="2" fill="#fff"/></svg></div>
+  <p>회원·게스트·키오스크 <b>공통 규칙</b>,<br>동의 전 <b>403</b> · 남의 결과 <b>404</b>,<br>게스트 데이터 <b>7일 후 삭제</b></p></div>
+</div></div>
+
+<section class="band white"><div class="wrap c">
+ <div class="chev"><i></i><i></i><i></i><svg width="18" height="10" viewBox="0 0 18 10"><path d="M1 1l8 7 8-7" fill="none" stroke="#fff" stroke-width="1.6"/></svg></div>
+ <p class="eb">Insight</p>
+ <h2 class="ttl">AI는 <em>한 번만</em>, 얼굴은 <em>원본 그대로</em></h2>
+ <p class="txt">Gemini는 헤어와 함께 턱선·얼굴 크기·구도까지 변경<br>유료 호출은 1회로 줄이고, 검사·합성·컬러 변경은 직접 처리</p>
+
+ <div class="blk"><p class="eb">PART 1 · AI Hair Studio</p><h2 class="ttl">헤어 합성 파이프라인</h2><p class="txt">생성 전후 검사와 원본 합성으로 얼굴이 바뀌지 않게</p></div>
+</div><div class="wrap"><div class="big"><div class="quad"><span class="dot"></span><div class="q"><h4>호출 전 검사<small>Pre-check</small></h4><ul><li>얼굴 검출, <b>기울기 10° 이내</b></li><li>측면 회전 0.35 이내, 얼굴 폭 120px 이상</li><li>미달 시 <b>AI 호출 없이 422</b></li></ul></div><div class="q"><h4>호출 후 검사<small>Output check</small></h4><ul><li>크기·기울기·회전 원본 비교</li><li>불일치 시 <b>실패 처리</b></li><li>왜곡된 얼굴 미노출</li></ul></div><div class="q"><h4>원본 얼굴 유지<small>Align &amp; blend</small></h4><ul><li>랜드마크 <b>468개</b>로 정렬</li><li>눈썹~턱은 <b>원본 우선</b></li><li>톤 매칭 후 피라미드 블렌딩</li></ul></div><div class="q"><h4>생성 비용<small>Cost</small></h4><ul><li>스타일당 <b>Gemini 1회 ≈ ₩100</b></li><li>32색 컬러 <b>브라우저 처리 ₩0</b></li><li>자동 재시도 없음 (대기 2분 초과)</li></ul></div></div><span class="go">→</span><div class="tiles"><div class="tile"><h5>원본</h5><img src="assets/boa/hair-original.jpg" alt="원본"></div><div class="tile"><h5>AI 합성 1회</h5><img src="assets/boa/hair-synth.jpg" alt="AI 합성 1회"></div><div class="tile"><h5>애쉬 그레이 · ₩0</h5><img src="assets/boa/hair-ash.jpg" alt="애쉬 그레이"></div><div class="tile"><h5>와인 레드 · ₩0</h5><img src="assets/boa/hair-red.jpg" alt="와인 레드"></div></div>
+ <div class="dia"><h4>파이프라인</h4><div class="sv"><svg viewBox="0 0 960 282" role="img" aria-label="Hair synthesis pipeline: one paid call, local checks and compositing, browser recoloring"><defs><marker id="hair-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9fbcb0"/></marker></defs><text class="lane" x="12" y="24">BROWSER</text><line x1="0" x2="960" y1="95" y2="95" stroke="#eeece9" stroke-dasharray="4 4"/><text class="lane" x="12" y="114">SERVER · LOCAL</text><line x1="0" x2="960" y1="185" y2="185" stroke="#eeece9" stroke-dasharray="4 4"/><text class="lane" x="12" y="204">EXTERNAL AI · PAID</text><g class="web"><rect x="12.0" y="36" width="116" height="52" rx="10"/><text class="ti" x="70" y="58" text-anchor="middle">Photo + style</text><text class="su" x="70" y="75" text-anchor="middle">upload or pick</text></g><g class="srv"><rect x="148.0" y="126" width="116" height="52" rx="10"/><text class="ti" x="206" y="148" text-anchor="middle">Pre-check</text><text class="su" x="206" y="165" text-anchor="middle">face · tilt · size</text></g><g class="ai"><rect x="284.0" y="216" width="116" height="52" rx="10"/><text class="ti" x="342" y="238" text-anchor="middle">Gemini edit</text><text class="su" x="342" y="255" text-anchor="middle">1 call · 1K base</text></g><g class="srv"><rect x="420.0" y="126" width="116" height="52" rx="10"/><text class="ti" x="478" y="148" text-anchor="middle">Output check</text><text class="su" x="478" y="165" text-anchor="middle">scale · tilt · area</text></g><g class="srv"><rect x="556.0" y="126" width="116" height="52" rx="10"/><text class="ti" x="614" y="148" text-anchor="middle">Align &amp; blend</text><text class="su" x="614" y="165" text-anchor="middle">keeps source face</text></g><g class="srv"><rect x="692.0" y="126" width="116" height="52" rx="10"/><text class="ti" x="750" y="148" text-anchor="middle">Hair mask</text><text class="su" x="750" y="165" text-anchor="middle">segment + strands</text></g><g class="web"><rect x="828.0" y="36" width="116" height="52" rx="10"/><text class="ti" x="886" y="58" text-anchor="middle">Lab recolor</text><text class="su" x="886" y="75" text-anchor="middle">32 colors · no AI</text></g><path class="arr" d="M128 62H206V124" marker-end="url(#hair-arr)"/><path class="arr" d="M264 152H342V214" marker-end="url(#hair-arr)"/><path class="arr" d="M400 242H478V180" marker-end="url(#hair-arr)"/><path class="arr" d="M536 152H554" marker-end="url(#hair-arr)"/><path class="arr" d="M672 152H690" marker-end="url(#hair-arr)"/><path class="arr" d="M808 152H886V90" marker-end="url(#hair-arr)"/></svg></div><p class="note">주황 = 유료 AI 호출 · 분홍 = 서버 · 보라 = 브라우저 · 테스트 인물은 Google Flow로 생성한 가상 인물, 결과는 보정 없이 BOA에서 내보냄</p></div>
+</div></div>
+
+<div class="wrap c"><div class="blk"><p class="eb">PART 2 · Makeup Studio</p><h2 class="ttl">메이크업 렌더링</h2><p class="txt">얼굴 준비는 서버에서 한 번, 이후 모든 변경은 브라우저에서</p></div></div>
+<div class="wrap"><div class="big"><div class="quad"><span class="dot"></span><div class="q"><h4>서버 준비<small>1회</small></h4><ul><li>랜드마크 <b>478개</b></li><li>인페인팅으로 눈썹 제거</li><li><b>외부 AI 없음</b> · 사진 미저장</li></ul></div><div class="q"><h4>마스크 생성<small>Web Worker</small></h4><ul><li>사진별 부위 마스크 1회 생성</li><li>UI 멈춤 없음</li><li>최신 렌더만 표시</li></ul></div><div class="q"><h4>브라우저 렌더<small>Canvas</small></h4><ul><li>레이어 <b>11개</b> · 모양 <b>48가지</b></li><li>색만 변경, 밝기 유지</li><li>눈썹 18종 · 속눈썹 5종</li></ul></div><div class="q"><h4>추천 룩<small>데일리·격식·야외·파티</small></h4><ul><li>피부톤 → 쿠션 호수, 립·볼·눈 색</li><li>얼굴형·코·광대 → 블러셔·쉐딩 위치</li><li><b>슬라이더 즉시 반영</b></li></ul></div></div><span class="go">→</span><div class="tiles"><div class="tile"><h5>BEFORE</h5><img src="assets/boa/hair-synth.jpg" alt="BEFORE"></div><div class="tile"><h5>야외 룩</h5><img src="assets/boa/mk-outdoor.jpg" alt="야외 룩"></div><div class="tile"><h5>격식 룩</h5><img src="assets/boa/mk-formal.jpg" alt="격식 룩"></div><div class="tile"><h5>커스텀 룩</h5><img src="assets/boa/mk-custom.jpg" alt="커스텀 룩"></div></div>
+ <p class="note">피부톤·얼굴형 분석은 팀원 모듈 결과를 입력으로 사용 · 실제 제품 색을 보장하지 않는 가상 미리보기</p>
+</div></div>
+
+<div class="wrap c"><div class="blk"><p class="eb">PART 3 · Account &amp; Privacy</p><h2 class="ttl">회원·개인정보</h2><p class="txt">누가 볼 수 있고, 얼마나 보관하고, 언제 지우는지</p></div></div>
+<div class="wrap"><div class="big"><div class="quad"><span class="dot"></span><div class="q"><h4>동의 먼저<small>Consent</small></h4><ul><li>동의 세션 없으면 <b>분석 API 403</b></li><li>동의 변경은 이력으로 누적</li><li>필수 약관은 탈퇴로만 종료</li></ul></div><div class="q"><h4>본인만 조회<small>Ownership</small></h4><ul><li>모든 결과 조회에 소유자 검사</li><li>남의 결과는 <b>404</b>, 존재 여부 숨김</li><li>계정 이전 후 예전 게스트 ID 차단</li></ul></div><div class="q"><h4>최소 보관<small>Minimize</small></h4><ul><li>합성 원본 <b>메모리에서만</b> 사용</li><li>외부 AI에는 사진만, <b>프롬프트에 개인정보 없음</b></li><li>리프레시 토큰·IP는 해시 저장</li></ul></div><div class="q"><h4>만료·삭제<small>Cleanup</small></h4><ul><li>게스트 데이터 <b>7일 후 삭제</b></li><li>매일 04:00 정리, 다중 서버 안전</li><li>탈퇴 시 결과·동의·토큰 일괄 삭제</li></ul></div></div><span class="go">→</span><div class="tiles"><div class="tile num"><h5>동의 전 분석</h5><div><b>403</b><br><span>동의 세션 필수</span></div></div><div class="tile num"><h5>남의 결과</h5><div><b>404</b><br><span>존재 여부도 숨김</span></div></div><div class="tile num"><h5>게스트 보관</h5><div><b>7일</b><br><span>이후 자동 삭제</span></div></div><div class="tile num"><h5>액세스 토큰</h5><div><b>15분</b><br><span>리프레시 30일 · 매번 교체</span></div></div></div>
+ <div class="dia"><h4>로그인·가입 흐름</h4><div class="sv"><svg viewBox="0 0 960 340" role="img" aria-label="Sign-in and signup flow: authentication is separate from account creation; guest results transfer at signup"><defs><marker id="auth-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9fbcb0"/></marker></defs><g class="srv"><rect x="20" y="108" width="190" height="56" rx="10"/><text class="ti" x="115" y="132" text-anchor="middle">Google sign-in</text><text class="su" x="115" y="149" text-anchor="middle">ID-token signature check</text></g><g class="srv"><rect x="260" y="108" width="170" height="56" rx="10"/><text class="ti" x="345" y="132" text-anchor="middle">Account lookup</text><text class="su" x="345" y="149" text-anchor="middle">google_sub, then email</text></g><g class="key"><rect x="480" y="40" width="210" height="56" rx="10"/><text class="ti" x="585" y="64" text-anchor="middle">Sign in</text><text class="su" x="585" y="81" text-anchor="middle">15-min JWT · rotating refresh</text></g><g class="srv"><rect x="480" y="176" width="210" height="56" rx="10"/><text class="ti" x="585" y="200" text-anchor="middle">Signup token</text><text class="su" x="585" y="217" text-anchor="middle">10 min · current terms</text></g><g class="srv"><rect x="740" y="176" width="200" height="56" rx="10"/><text class="ti" x="840" y="200" text-anchor="middle">Signup transaction</text><text class="su" x="840" y="217" text-anchor="middle">user · consent · transfer</text></g><g class="web"><rect x="740" y="272" width="200" height="56" rx="10"/><text class="ti" x="840" y="296" text-anchor="middle">Guest / kiosk session</text><text class="su" x="840" y="313" text-anchor="middle">consent first · 7 days</text></g><path class="arr" d="M210 136H258" marker-end="url(#auth-arr)"/><path class="arr" d="M430 128H455V68H478" marker-end="url(#auth-arr)"/><path class="arr" d="M430 144H455V204H478" marker-end="url(#auth-arr)"/><path class="arr" d="M690 204H738" marker-end="url(#auth-arr)"/><path class="arr" d="M840 176V68H692" marker-end="url(#auth-arr)"/><path class="arr" d="M840 272V234" marker-end="url(#auth-arr)"/><text class="lbl" x="462" y="106">existing</text><text class="lbl" x="462" y="170">new</text><text class="lbl" x="848" y="128">signed in</text><text class="lbl" x="20" y="304">Analysis APIs resolve the requester with get_actor():</text><text class="lbl" x="20" y="322">kiosk → member → guest → anonymous.</text></svg></div><p class="note"><b style="color:#d94a7a">실사용 버그</b> 탭 여러 개에서 동시 토큰 갱신 → 전부 로그아웃. Web Lock으로 한 탭씩 갱신하도록 수정</p></div>
+</div></div>
+</section>
+
+<section class="end"><div class="wrap">
+ <div class="c"><p class="eb">More</p><h2 class="ttl">상세 기록</h2></div>
+ <div style="margin-top:26px">
+ <details><summary>시도했다가 버린 방법 9가지</summary>
+  <ul class="nl">
+   <li><h4>헤어 마스크</h4><p><span>ViTMatte: 시스루 잔머리 소실, 베이스당 7~9초</span><span>BiSeNet: 1~2px 잔머리 뭉개짐, 비상업 학습 데이터</span><span>크로마키 베이스: 이마에 뿌연 자국</span><span class="k">→ 세그멘테이션 + 이마 잔머리 보강</span></p></li>
+   <li><h4>생성</h4><p><span>색마다 재생성: 색당 약 $0.034</span><span>어두운 베이스 밝게 편집: 건당 $0.134, 상한 초과</span><span>밝기별 베이스 3장: 흰 테두리·유령 잔머리</span><span class="k">→ 베이스 1장 + 브라우저 컬러 변경</span></p></li>
+   <li><h4>합성</h4><p><span>메시 워프·TPS: 머리카락 구겨짐</span><span>얼굴 크기를 AI에 맞춤: 얼굴 자체 변형</span><span>눈두덩 경계 합성: 눈썹·눈 부자연스러움</span><span class="k">→ 랜드마크 468개 정렬 + 피라미드 블렌딩</span></p></li>
+  </ul>
+  <div class="diag2"><figure style="margin:0"><img src="assets/boa/diag-fringe-prob.jpg" alt=""><figcaption>시스루뱅 헤어 확률(빨강=헤어)</figcaption></figure><figure style="margin:0"><img src="assets/boa/diag-changed-pixels.jpg" alt=""><figcaption>모델이 바꾼 픽셀(빨강)</figcaption></figure></div>
+ </details>
+ <details><summary>설계 이유</summary>
+  <ul class="nl">
+   <li><h4>Face에서 출발</h4><p>개인 프로젝트 Face(2026.04 — 06)를 팀 투표로 BOA로 확장. 피부 병변은 의료 진단 영역이라 제외</p></li>
+   <li><h4>헤어만 안 붙인 이유</h4><p>긴 머리 → 단발 시 기존 머리가 어깨에 잔존. 헤어·목·옷은 생성 이미지, 얼굴만 원본</p></li>
+   <li><h4>RGB 대신 Lab</h4><p>밝기와 색 분리, 잔머리·윤기 보존</p></li>
+   <li><h4>로그인 검증</h4><p>브라우저는 인가 코드만 전달, 서버에서 ID 토큰 서명·발급자·대상·만료 확인</p></li>
+   <li><h4>비용 산정</h4><p>2026.11 Google 공개 단가 기준 추정, 실제 청구액 아님</p></li>
+  </ul>
+ </details>
+ <details><summary>남은 과제</summary>
+  <ul class="nl">
+   <li><h4>외부 전송</h4><p>합성용 원본 사진은 여전히 Google로 전송</p></li>
+   <li><h4>결과 접근</h4><p>생성 결과가 정적 URL로 제공, 소유자 검사보다 약함</p></li>
+   <li><h4>작업 복구</h4><p>백그라운드 작업 재시작 시 복구 불가</p></li>
+   <li><h4>보안 로그</h4><p>접근 로그·리프레시 재사용 탐지 없음</p></li>
+  </ul>
+ </details>
+ </div>
+ <div class="links"><a href="https://github.com/GangJiyeon/BOA" target="_blank" rel="noopener">BOA 저장소 ↗</a><a href="https://github.com/GangJiyeon/BOA/blob/main/backend/app/services/hair_studio.py" target="_blank" rel="noopener">헤어 파이프라인 ↗</a><a href="https://github.com/GangJiyeon/BOA/blob/main/frontend/src/studio/makeup.ts" target="_blank" rel="noopener">메이크업 렌더링 ↗</a><a href="https://github.com/GangJiyeon/BOA/blob/main/backend/app/api/deps.py" target="_blank" rel="noopener">접근 규칙 ↗</a></div>
+ <p class="foot">Kang Jiyeon (Sally) · <a href="index.html#work">Selected work</a> · <a href="nutrisnap.html">NutriSnap</a></p>
+</div></section>
+</body></html>

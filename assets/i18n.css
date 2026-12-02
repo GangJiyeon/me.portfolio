@@ -16,3 +16,8 @@ html[lang=ko] .cover-summary{letter-spacing:0}
 html[lang=ko] .cover-panel h1{font-size:clamp(80px,12.5vw,200px);letter-spacing:-.065em}
 @media(max-width:1100px){html[lang=ko] .cover-panel h1{font-size:12.5vw}}
 @media(max-width:760px){html[lang=ko] .cover-panel h1{font-size:14vw}}
+/* badge strap: end inside the card slot (2026-12-02) */
+.badge-stage .badge-strap{top:-8px;height:71px;left:calc(50% - 21px);border-radius:0 0 3px 3px}
+/* BOA card: source / generated / recolored strip (2026-12-02) */
+.wcard-trio{display:flex;gap:3px}
+.wcard-trio img{flex:1;min-width:0;width:auto!important;object-position:center 22%!important}
