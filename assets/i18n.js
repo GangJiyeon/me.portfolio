@@ -412,7 +412,7 @@ const KO = {
   "Technical notes & verification": "기술 문서·검증",
   "Reproduction and benchmark notes are being prepared. Nutrition and portion accuracy are outside the detector evaluation.": "재현·벤치마크 문서를 준비 중. 영양과 분량의 정확도는 탐지 모델 평가 범위에 미포함.",
   "Data & training notes ↗": "데이터·학습 문서 ↗",
-  "ONNX serving notes ↗": "ONNX 서빙 문서 ↗",
+  "ONNX serving notes ↗": "ONNX 서빙 문서 ↗", "Backend code (my part) ↗": "백엔드 코드 (담당 파트) ↗",
   "Kang Jiyeon (Sally) · ML pipeline & inference API": "강지연 (Sally) · ML 파이프라인·추론 API",
   "Selected app backend features developed collaboratively.": "앱 백엔드 일부 기능은 팀 협업",
   "View repository ↗": "저장소 보기 ↗",
