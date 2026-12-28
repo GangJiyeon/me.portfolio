@@ -1,4 +1,6 @@
 const KO = {
+  "System structure": "시스템 구성",
+  "Each part is verified on its own. The uncalibrated bridge is drawn as a dashed box.": "각 부분을 따로 검증. 보정되지 않은 연결식은 점선 표시.",
   "01 / The question": "01 / 질문과 접근",
   "02 / Simulator and harness": "02 / 시뮬레이터와 하네스",
   "03 / Data pipeline": "03 / 데이터 파이프라인",
