@@ -1,8 +1,8 @@
 const KO = {
-  "The checker that could be fooled": "속을 수 있었던 검증기",
-  "The harness already verified inputs, sample preservation, finite values and quantile order. Then I attacked it: leave the raw sample untouched and alter only the reported mean, SD, p10, p90 or ODE reduction. All five passed.": "하네스는 이미 입력·표본 보존·유한값·분위수 순서를 확인하고 있었습니다. 그래서 공격해봤습니다. 원 표본은 그대로 두고 보고되는 평균·SD·10분위·90분위·ODE 감소율만 바꿨습니다. 다섯 개 전부 통과했습니다.",
-  "Adding sample-statistic consistency and a baseline-AUC check turns all five into rejections.": "표본 통계 정합성과 기준 AUC 검사를 추가하니 다섯 개 모두 거절됩니다.",
-  "Tampering was applied to an evaluation copy only. This measures the checker, not a real model error rate.": "조작은 평가용 복사본에만 적용했습니다. 검증기를 잰 것이지 실제 모델의 오류율이 아닙니다.",
+  "Summaries that passed without matching their data": "요약값만 바꾸면 통과하던 검사",
+  "The harness checks inputs, sample preservation, finite values and quantile order. I tested whether that was enough: leave the raw sample untouched and change only the reported mean, SD, p10, p90 or ODE reduction. All five went through.": "하네스는 입력과 표본 보존, 유한값, 분위수 순서를 확인합니다. 그걸로 충분한지 직접 시험했습니다. 원 표본은 그대로 두고 보고되는 평균·SD·10분위·90분위·ODE 감소율만 바꿔봤더니, 다섯 가지 모두 그대로 통과했습니다.",
+  "Adding a sample-statistic consistency check and a baseline-AUC check turns all five into rejections.": "표본 통계 정합성과 기준 AUC 검사를 추가해 다섯 가지 모두 거절되도록 고쳤습니다.",
+  "Tampering was applied to an evaluation copy only. This measures the checker, not a model's real error rate.": "조작은 평가용 복사본에만 적용했습니다. 검증기를 잰 것이지 모델의 실제 오류율이 아닙니다.",
   "TAMPERED FIELD": "조작한 값",
   "BEFORE": "수정 전",
   "AFTER": "수정 후",
