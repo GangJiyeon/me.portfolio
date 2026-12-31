@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BOA — Case Study</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<link rel="stylesheet" href="assets/case.css">
+<style>
+:root{--accent:#ec6a7d;--accent-deep:#d9506a;--hl:#ffd0d8;--tint:#fff1f3;--soft:#fff5f7;--bg:#fffafb}
+/* card internals */
+.order{display:flex;flex-direction:column;gap:12px}
+.ord{display:grid;grid-template-columns:28px 1fr auto;gap:12px;align-items:center}
+.ord em{font-style:normal;width:28px;height:28px;border-radius:50%;background:var(--soft);color:var(--accent);display:grid;place-items:center;font-size:12px;font-weight:800}
+.ord .bar{height:40px;border-radius:12px;background:#f6f3f3;display:flex;align-items:center;padding:0 16px;font-size:14px;font-weight:700}
+.ord:first-child em{background:var(--accent);color:#fff}
+.ord:first-child .bar{background:var(--accent);color:#fff}
+.ord small{font-size:12px;color:var(--muted)}
+.ba{display:flex;flex-direction:column;gap:14px}
+.ba-row{display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:center}
+.ba-row>span{font-size:12.5px;font-weight:700;color:var(--muted)}
+.ba-row .t{display:flex;gap:8px;flex-wrap:wrap}
+.tab{display:inline-flex;align-items:center;padding:9px 13px;border-radius:10px;font-size:13px;font-weight:600}
+.tab.on{background:var(--accent);color:#fff}
+.tab.x{border:1.5px dashed #d8d0d0;color:#b8b0b0;text-decoration:line-through}
+.tab.wait{border:1.5px solid #eee3e3;color:var(--muted)}
+.ba-row .why{font-size:12.5px;color:var(--muted)}
+.duo{display:flex;gap:12px}
+.duo figure{margin:0;flex:1}
+.duo img{width:100%;aspect-ratio:3/3.4;object-fit:cover;object-position:50% 18%;border-radius:14px;display:block}
+.duo figcaption{margin-top:8px;font-size:12px;color:var(--muted);text-align:center}
+.diag{display:flex;gap:20px;align-items:center}
+.diag img{width:150px;border-radius:12px;display:block}
+.steps3{display:flex;flex-direction:column;gap:12px}
+.s3{display:grid;grid-template-columns:44px 1fr auto;gap:14px;align-items:center;padding:14px 16px;border-radius:14px;background:#f8f4f4}
+.s3 em{font-style:normal;width:44px;height:44px;border-radius:50%;background:#fff;color:var(--accent);display:grid;place-items:center;font-weight:800;font-size:13px}
+.s3 b{display:block;font-size:14.5px}
+.s3 span{display:block;margin-top:3px;font-size:12px;color:var(--muted)}
+.s3 .n{font-size:12px;font-weight:800;color:var(--accent-deep);background:#fff;padding:6px 10px;border-radius:999px}
+.s3.hot{background:var(--soft);border:1.5px solid var(--hl)}
+.s3.hot em{background:var(--accent);color:#fff}
+.looks{display:flex;gap:12px}
+.looks figure{margin:0;flex:1}
+.looks img{width:100%;aspect-ratio:3/3.6;object-fit:cover;object-position:50% 22%;border-radius:14px;display:block}
+.looks figcaption{margin-top:8px;font-size:12px;color:var(--body);text-align:center}
+.swatch{display:flex;gap:10px}
+.swatch figure{margin:0;flex:1}
+.swatch img{width:100%;aspect-ratio:3/3.6;object-fit:cover;object-position:50% 20%;border-radius:14px;display:block}
+.swatch figcaption{margin-top:8px;font-size:12px;color:var(--body);text-align:center}
+@media(max-width:900px){.diag{flex-direction:column;align-items:flex-start}}
+</style></head><body>
+
+<section class="hero">
+ <div class="w">
+  <div class="meta">
+   <div><b>기여도</b><span>4인 팀 · 회원·데이터, 헤어 합성, 메이크업 담당</span></div>
+   <div><b>기간</b><span>2026.09 – 2026.11</span></div>
+   <div><b>유형</b><span>캡스톤 · 뷰티 키오스크</span></div>
+  </div>
+  <h1>beauty kiosk,<br>BOA<i>.</i></h1>
+ </div>
+ <div class="device"><img src="assets/boa/screens/hair-color.jpg" width="1200" height="1098" alt="BOA 헤어 컬러 화면"></div>
+</section>
+
+<section class="w" style="padding-bottom:120px">
+ <div class="overview">
+  <div>
+   <p class="label">OVERVIEW</p>
+   <h2 class="title">내 얼굴에 먼저 써 보고 고르는<br><b>맞춤형 뷰티 키오스크</b></h2>
+   <p class="lead">BOA는 피부와 얼굴형을 분석해 어울리는 제품과 헤어스타일을 추천하고, 실제 사진에 씌워 보는 맞춤형 뷰티 키오스크 프로젝트입니다. 혼자 시작한 피부 관리 프로젝트가 팀 투표와 교수님 추천으로 채택되어 4인 팀 프로젝트가 되었습니다.</p>
+   <p class="lead">팀에서 <b>회원·개인정보, AI 헤어 합성, 메이크업 스튜디오</b>를 맡았습니다. 얼굴 사진은 개인정보로 다루고, 외부 AI 결과는 검사를 통과한 것만 보여주는 것을 기준으로 삼았습니다.</p>
+  </div>
+  <figure class="shot"><img src="assets/boa/screens/hair-rec.jpg" width="1100" height="1006" alt="얼굴형 기반 헤어 추천 화면"><figcaption>얼굴형 분석(팀원)과 헤어 추천 화면</figcaption></figure>
+ </div>
+</section>
+
+<section class="sec tint" id="accounts">
+ <div class="w">
+  <p class="label">ACCOUNTS &amp; DATA</p>
+  <h2 class="title">얼굴 사진은 <b>개인정보</b>,<br>결과는 <b>주인만</b> 보도록</h2>
+  <p class="lead">회원·비회원·키오스크가 같은 기능을 사용합니다. 요청자 판별을 하나로 통일하고, 모든 결과 조회에 같은 소유권 확인과 7일 자동 삭제를 적용했습니다.</p>
+  <div class="pair">
+   <div>
+    <p class="ch">요청자 판별 순서</p>
+    <div class="jbox">
+     <div class="order">
+      <div class="ord"><em>1</em><div class="bar">키오스크</div><small>기기 모드 우선</small></div>
+      <div class="ord"><em>2</em><div class="bar">회원</div><small>JWT 15분</small></div>
+      <div class="ord"><em>3</em><div class="bar">비회원</div><small>동의 후 7일</small></div>
+      <div class="ord"><em>4</em><div class="bar">익명</div><small>분석 API 차단</small></div>
+     </div>
+     <p class="jnote">공용 기기에서는 남은 로그인 쿠키보다 <b>기기 모드</b>가 먼저여야 앞사람 결과와 섞이지 않습니다. 남의 결과는 403이 아닌 <b>404</b>로 응답해 존재 여부도 숨깁니다.</p>
+    </div>
+    <div class="drop"><i></i></div>
+    <div class="verdict">공용 키오스크에서도 결과가 섞이지 않음</div>
+   </div>
+   <div>
+    <p class="ch">탭 여러 개가 동시에 토큰을 갱신하면?</p>
+    <div class="jbox">
+     <div class="ba">
+      <div class="ba-row"><span>수정 전</span><div class="t"><span class="tab on">탭 A 갱신</span><span class="tab x">탭 B</span><span class="tab x">탭 C</span></div></div>
+      <div class="ba-row"><span></span><span class="why">첫 갱신이 나머지 탭의 토큰을 무효로 만들어 전부 로그아웃</span></div>
+      <div class="ba-row"><span>수정 후</span><div class="t"><span class="tab on">탭 A 갱신</span><span class="tab wait">탭 B 건너뜀</span><span class="tab wait">탭 C 건너뜀</span></div></div>
+     </div>
+     <p class="jnote"><b>Web Lock</b>으로 한 번에 한 탭만 갱신하고, 이미 갱신됐으면 나머지 탭은 건너뛰게 했습니다. 탈퇴 회원 토큰은 DB에서 회원을 다시 확인해 최대 15분 남던 경로를 막았습니다.</p>
+    </div>
+    <div class="drop"><i></i></div>
+    <div class="verdict">실사용 중 나온 전체 로그아웃 해결</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="hair">
+ <div class="w">
+  <p class="label">HAIR SYNTHESIS</p>
+  <h2 class="title">이미지 모델은 <b>머리만</b> 바꾸지 않았다</h2>
+  <p class="lead">Gemini 이미지 편집에 헤어스타일을 요청하면 턱선과 얼굴 크기, 어깨까지 함께 바뀌었습니다. FACE_LOCK·FRAME_LOCK 프롬프트로도 막을 수 없었습니다.</p>
+  <div class="pair">
+   <div>
+    <p class="ch">원본과 합성 결과</p>
+    <div class="jbox">
+     <div class="duo"><figure><img src="assets/boa/hair-original.jpg" alt="원본"><figcaption>원본</figcaption></figure><figure><img src="assets/boa/hair-synth.jpg" alt="합성"><figcaption>합성 · 얼굴은 원본 유지</figcaption></figure></div>
+    </div>
+    <div class="drop"><i></i></div>
+    <div class="verdict">길이·질감·앞머리만 변경</div>
+   </div>
+   <div>
+    <p class="ch">이미지 모델이 바꾼 픽셀</p>
+    <div class="jbox">
+     <div class="diag"><img src="assets/boa/diag-changed-pixels.jpg" alt="바뀐 픽셀 시각화"><p class="jnote" style="margin:0">빨간 영역이 모델이 바꾼 부분입니다. 새 머리 외에 <b>어깨·팔·몸 경계</b>까지 달라졌습니다.<br><br>그래서 머리만 AI 결과에서 가져오고, 얼굴은 원본에 다시 합성합니다.</p></div>
+    </div>
+    <div class="drop"><i></i></div>
+    <div class="verdict">프롬프트만으로는 얼굴 보존 불가</div>
+   </div>
+  </div>
+
+  <div class="band">
+   <h3><b>머리는 AI 결과, 얼굴은 원본</b>으로 다시 합성</h3>
+   <p class="sub">유료 호출은 한 번만 하고, 호출 전후 검사와 정렬·블렌딩·염색은 서버와 브라우저에서 직접 처리합니다. 150–200회 합성, 30명 이상의 얼굴로 육안 판정했습니다.</p>
+   <div class="flow">
+    <div class="fs"><b>사진 · 스타일</b><span>업로드 또는 선택</span></div><i class="fl"></i>
+    <div class="fs"><b>사전 검사</b><span>기울기 · 돌림 · 크기</span></div><i class="fl"></i>
+    <div class="fs key"><b>Gemini 1회</b><span>유일한 유료 단계</span></div><i class="fl"></i>
+    <div class="fs"><b>결과 검사</b><span>크기 · 기울기 · 겹침</span></div><i class="fl"></i>
+    <div class="fs"><b>정렬 · 블렌딩</b><span>468점 · 피라미드 6단계</span></div><i class="fl"></i>
+    <div class="fs"><b>Lab 염색</b><span>32색 · AI 호출 없음</span></div>
+   </div>
+   <p class="legend">흰 칸만 외부 AI 호출, 나머지는 OpenCV·MediaPipe(서버)와 브라우저에서 처리</p>
+   <div class="kv2">
+    <div><h4>호출 전 검사</h4><dl><dt>기울기</dt><dd>10° 이하</dd><dt>돌림</dt><dd>0.35 이하</dd><dt>얼굴 폭</dt><dd>120px 이상</dd></dl></div>
+    <div><h4>호출 후 검사</h4><dl><dt>크기</dt><dd>원본 대비 12% 이내</dd><dt>기울기</dt><dd>4° · 돌림 0.15 이내</dd><dt>겹침</dt><dd>80% 이상</dd></dl></div>
+   </div>
+  </div>
+
+  <div class="opts">
+   <span class="tag">시도했다가 뺀 방법</span>
+   <p class="quote">경계를 정밀하게 잡는 도구는 시스루 앞머리에서, 워프는 머리 왜곡에서 막힘</p>
+   <div class="opt-grid">
+    <div class="opt"><span class="av n">매팅</span><small>머리 마스크 · ViTMatte</small><p>트라이맵이 이마를 배경으로 확정해 <b>시스루 가닥 알파가 0</b>. 베이스당 7~9초.</p></div>
+    <div class="opt"><span class="av">파싱</span><small>머리 마스크 · BiSeNet</small><p>512px 입력이라 <b>1~2px 가닥이 뭉개짐</b>. 학습 데이터가 비상업 라이선스.</p></div>
+    <div class="opt"><span class="av n">크로마</span><small>머리 마스크 · 크로마키 베이스</small><p>가닥 단위 색이 없고 <b>이마와 눈썹이 뿌옇게 번짐</b>.</p></div>
+    <div class="opt"><span class="av">재생성</span><small>생성 구조 · 색마다 재생성</small><p>경량 모델도 <b>색마다 약 $0.034, 4초</b>.</p></div>
+    <div class="opt"><span class="av n">워프</span><small>합성 · 메시 워프 · TPS</small><p>형태를 맞추려다 <b>머리가 구겨지거나 늘어남</b>.</p></div>
+    <div class="opt"><span class="av">얼굴</span><small>합성 · 사용자 얼굴을 AI에 맞춤</small><p>결과적으로 <b>사용자 얼굴이 바뀜</b>. 얼굴 보정이라 제외.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec tint" id="makeup">
+ <div class="w">
+  <p class="label">MAKEUP STUDIO</p>
+  <h2 class="title">룩을 바꿀 때마다<br><b>AI를 부르지 않는</b> 렌더링</h2>
+  <p class="lead">룩마다 생성 모델을 부르면 느리고 비쌉니다. 얼굴 준비는 서버에서 한 번만 하고, 이후 렌더링은 전부 브라우저에서 처리합니다. AI 생성 테스트 얼굴 30명(여 20, 남 10)과 언더톤 2 × 피부톤 3 조합으로 위치와 농도를 맞췄습니다.</p>
+  <div class="pair">
+   <div>
+    <p class="ch">같은 얼굴, 세 가지 룩</p>
+    <div class="jbox">
+     <div class="looks">
+      <figure><img src="assets/boa/mk-outdoor.jpg" alt=""><figcaption>야외 활동</figcaption></figure>
+      <figure><img src="assets/boa/mk-formal.jpg" alt=""><figcaption>격식</figcaption></figure>
+      <figure><img src="assets/boa/mk-custom.jpg" alt=""><figcaption>직접 꾸미기</figcaption></figure>
+     </div>
+    </div>
+    <div class="drop"><i></i></div>
+    <div class="verdict">룩 전환·슬라이더 조작 시 서버·AI 호출 없음</div>
+   </div>
+   <div>
+    <p class="ch">렌더링 3단계</p>
+    <div class="jbox">
+     <div class="steps3">
+      <div class="s3"><em>01</em><div><b>서버에서 1회 준비</b><span>랜드마크 478점 · 눈썹 제거 · 사진 미저장</span></div><span class="n">1회</span></div>
+      <div class="s3"><em>02</em><div><b>Web Worker 마스크</b><span>부위별 마스크를 백그라운드에서 생성</span></div><span class="n">사진당 1회</span></div>
+      <div class="s3 hot"><em>03</em><div><b>변경마다 렌더링</b><span>레이어 11개 · 형태 48개 · 명도는 두고 색만</span></div><span class="n">즉시</span></div>
+     </div>
+    </div>
+    <div class="drop"><i></i></div>
+    <div class="verdict">이벤트 루프·메인 스레드 모두 멈추지 않음</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer class="foot">강지연 (Sally) · 회원·데이터, AI 헤어 합성, 메이크업 스튜디오 &nbsp;·&nbsp; <a href="index.html">← 포트폴리오</a></footer>
+</body></html>

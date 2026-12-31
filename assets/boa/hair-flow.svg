@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 426" width="1120" height="426" font-family="-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#e8a3b2"/>
+    </marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#c9bcc0"/>
+    </marker>
+  </defs>
+  <rect width="1120" height="426" fill="#fff"/>
+
+  <!-- panels -->
+  <rect x="16" y="26" width="742" height="306" rx="14" fill="#fffafb" stroke="#f6e1e4" stroke-width="1.2"/>
+  <rect x="778" y="26" width="326" height="306" rx="14" fill="#fffafb" stroke="#f6e1e4" stroke-width="1.2"/>
+  <text x="34" y="46" font-size="10.5" font-weight="700" fill="#ec6a7d" letter-spacing=".8">서버 — 생성과 합성</text>
+  <text x="796" y="46" font-size="10.5" font-weight="700" fill="#ec6a7d" letter-spacing=".8">브라우저 — 염색</text>
+
+  <!-- ===== ROW A ===== -->
+  <g font-size="12">
+    <rect x="34" y="60" width="104" height="48" rx="10" fill="#fff5f7" stroke="#ffd0d8" stroke-width="1.3"/>
+    <text x="86" y="80" font-weight="700" fill="#222" text-anchor="middle">원본 사진</text>
+    <text x="86" y="96" font-size="10" fill="#9a8a90" text-anchor="middle">긴 변 1024px</text>
+
+    <rect x="172" y="60" width="150" height="48" rx="10" fill="#ec6a7d"/>
+    <text x="247" y="80" font-weight="700" fill="#fff" text-anchor="middle">입력 게이트</text>
+    <text x="247" y="96" font-size="10" fill="#ffd9e0" text-anchor="middle">기울기 · 돌림 · 얼굴 크기</text>
+
+    <rect x="356" y="60" width="166" height="48" rx="10" fill="#fff5f7" stroke="#ffd0d8" stroke-width="1.3"/>
+    <text x="439" y="80" font-weight="700" fill="#222" text-anchor="middle">패딩 · 회색 참조</text>
+    <text x="439" y="96" font-size="10" fill="#9a8a90" text-anchor="middle">패딩만 흐림 · 참조 얼굴 회색</text>
+
+    <rect x="556" y="60" width="168" height="48" rx="10" fill="#d94e65"/>
+    <text x="640" y="80" font-weight="700" fill="#fff" text-anchor="middle">유료 호출 1회</text>
+    <text x="640" y="96" font-size="10" fill="#ffd9e0" text-anchor="middle">생성 모델 · 재시도 없음</text>
+
+    <path d="M138 84 H168" stroke="#e8a3b2" stroke-width="1.4" marker-end="url(#a)"/>
+    <path d="M322 84 H352" stroke="#e8a3b2" stroke-width="1.4" marker-end="url(#a)"/>
+    <path d="M522 84 H552" stroke="#e8a3b2" stroke-width="1.4" marker-end="url(#a)"/>
+  </g>
+
+  <!-- wrap A -> B -->
+  <path d="M724 84 H740 Q750 84 750 94 V126 Q750 136 740 136 H120 Q110 136 110 146 V168" fill="none" stroke="#e8a3b2" stroke-width="1.4" marker-end="url(#a)"/>
+
+  <!-- ===== ROW B ===== -->
+  <g font-size="12">
+    <rect x="34" y="176" width="152" height="48" rx="10" fill="#ec6a7d"/>
+    <text x="110" y="196" font-weight="700" fill="#fff" text-anchor="middle">출력 게이트</text>
+    <text x="110" y="212" font-size="10" fill="#ffd9e0" text-anchor="middle">19건 측정값에서 임계</text>
+
+    <rect x="220" y="176" width="120" height="48" rx="10" fill="#fff5f7" stroke="#ffd0d8" stroke-width="1.3"/>
+    <text x="280" y="196" font-weight="700" fill="#222" text-anchor="middle">정렬</text>
+    <text x="280" y="212" font-size="10" fill="#9a8a90" text-anchor="middle">부분 어파인 · LMEDS</text>
+
+    <rect x="374" y="176" width="128" height="48" rx="10" fill="#fff5f7" stroke="#ffd0d8" stroke-width="1.3"/>
+    <text x="438" y="196" font-weight="700" fill="#222" text-anchor="middle">마스크</text>
+    <text x="438" y="212" font-size="10" fill="#9a8a90" text-anchor="middle">가닥 인페인트 · 눈썹</text>
+
+    <rect x="536" y="176" width="128" height="48" rx="10" fill="#fff5f7" stroke="#ffd0d8" stroke-width="1.3"/>
+    <text x="600" y="196" font-weight="700" fill="#222" text-anchor="middle">블렌딩</text>
+    <text x="600" y="212" font-size="10" fill="#9a8a90" text-anchor="middle">6단 피라미드 · 톤 3단</text>
+
+    <path d="M186 200 H216" stroke="#e8a3b2" stroke-width="1.4" marker-end="url(#a)"/>
+    <path d="M340 200 H370" stroke="#e8a3b2" stroke-width="1.4" marker-end="url(#a)"/>
+    <path d="M502 200 H532" stroke="#e8a3b2" stroke-width="1.4" marker-end="url(#a)"/>
+
+    <rect x="676" y="176" width="66" height="48" rx="10" fill="#fff" stroke="#ec6a7d" stroke-width="1.6"/>
+    <text x="709" y="197" font-weight="700" fill="#d94e65" text-anchor="middle" font-size="11">합성</text>
+    <text x="709" y="212" font-size="10" fill="#d94e65" text-anchor="middle">결과</text>
+    <path d="M664 200 H672" stroke="#e8a3b2" stroke-width="1.4" marker-end="url(#a)"/>
+  </g>
+
+  <!-- reject lane -->
+  <g>
+    <rect x="34" y="266" width="708" height="44" rx="10" fill="#fff" stroke="#e8c6cc" stroke-width="1.3" stroke-dasharray="5 4"/>
+    <text x="52" y="286" font-size="11.5" font-weight="700" fill="#b06273">거부 — 합성하지 않고 실패 처리</text>
+    <text x="52" y="301" font-size="10" fill="#9a8a90">두 게이트 모두 자동 재시도 없음 · 정렬 후 얼굴 너비·눈–턱 길이가 12% 넘게 어긋나도 거부</text>
+    <path d="M247 108 V140 Q247 150 237 150 H213 Q203 150 203 160 V266" fill="none" stroke="#c9bcc0" stroke-width="1.2" stroke-dasharray="4 4" marker-end="url(#ad)"/>
+    <path d="M110 224 V266" fill="none" stroke="#c9bcc0" stroke-width="1.2" stroke-dasharray="4 4" marker-end="url(#ad)"/>
+  </g>
+
+  <!-- server -> browser -->
+  <path d="M742 200 H774" stroke="#e8a3b2" stroke-width="1.4" marker-end="url(#a)"/>
+
+  <!-- ===== BROWSER ===== -->
+  <g font-size="12">
+    <rect x="796" y="60" width="290" height="48" rx="10" fill="#fff5f7" stroke="#ffd0d8" stroke-width="1.3"/>
+    <text x="941" y="80" font-weight="700" fill="#222" text-anchor="middle">가닥 알파 복원</text>
+    <text x="941" y="96" font-size="10" fill="#9a8a90" text-anchor="middle">분할이 놓친 이마 위 1–2px 가닥</text>
+
+    <rect x="796" y="124" width="290" height="48" rx="10" fill="#ec6a7d"/>
+    <text x="941" y="144" font-weight="700" fill="#fff" text-anchor="middle">Lab 재색 · 생성 1회로 32색</text>
+    <text x="941" y="160" font-size="10" fill="#ffd9e0" text-anchor="middle">어두운 색 하이라이트 보존 · 보정 1회</text>
+
+    <rect x="796" y="188" width="290" height="48" rx="10" fill="#fff5f7" stroke="#ffd0d8" stroke-width="1.3"/>
+    <text x="941" y="208" font-weight="700" fill="#222" text-anchor="middle">베이스 선택</text>
+    <text x="941" y="224" font-size="10" fill="#9a8a90" text-anchor="middle">올리기 1.6× 가중 · 규칙 아닌 비용</text>
+
+    <rect x="796" y="252" width="290" height="58" rx="10" fill="#fff" stroke="#ec6a7d" stroke-width="1.6"/>
+    <text x="941" y="274" font-size="11.5" font-weight="700" fill="#d94e65" text-anchor="middle">렌더 23 → 13 ms</text>
+    <text x="941" y="292" font-size="10" fill="#b06273" text-anchor="middle">32색 평균 오차 1.0 · 최대 3.3</text>
+
+    <path d="M941 108 V120" stroke="#e8a3b2" stroke-width="1.4" marker-end="url(#a)"/>
+    <path d="M941 172 V184" stroke="#e8a3b2" stroke-width="1.4" marker-end="url(#a)"/>
+    <path d="M941 236 V248" stroke="#e8a3b2" stroke-width="1.4" marker-end="url(#a)"/>
+  </g>
+
+  <!-- constants band -->
+  <g font-size="10" fill="#9a8a90">
+    <line x1="16" y1="352" x2="1104" y2="352" stroke="#f0dfe3" stroke-width="1"/>
+    <text x="16" y="374" font-size="10.5" font-weight="700" fill="#b06273">입력 게이트</text>
+    <text x="100" y="374">PHOTO_MAX_ROLL 10.0 · PHOTO_MAX_YAW 0.35 · PHOTO_MIN_FACE 120 · MAX_SIDE 1024</text>
+    <text x="16" y="394" font-size="10.5" font-weight="700" fill="#b06273">출력 게이트</text>
+    <text x="100" y="394">GEN_MAX_SCALE 0.12 · GEN_MAX_ROLL 4.0 · GEN_MAX_YAW 0.15 · GEN_MIN_KEEP 0.8 · FIT_MAX 0.12</text>
+    <text x="16" y="414" font-size="10.5" font-weight="700" fill="#b06273">전처리</text>
+    <text x="100" y="414">GaussianBlur σ = max(h,w) × 0.05 (패딩 영역만) · REF_FACE_GRAY 150</text>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1ZjVkNzk1ZS00NDlkLTQ2YzEtODVkOC1mNzJjYmQ2YWE4ZTUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaIXLWgfc3ZByzNYjb0qUCPoAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpjMDg4OTgwZi0zM2Q3LTRlOGItYTA1Ni05ZThlNGEzMjQ4MGRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoYIP0uwpOEGhVjxBsLwJ/6QAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggb5oBSSRvhUtofKX104ozCmL2E3ntSE73xi/8Wm/BrTGkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaMW/X+A/JAo8tuIh29TPqPIAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIOMvgUnBQXCN4RC/KtQuqBdzxuUTVaO0y0zJinDoIKmrZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSExZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjVmNWQ3OTVlLTQ0OWQtNDZjMS04NWQ4LWY3MmNiZDZhYThlNS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmNjMmViZjE4LTBiMWEtNDNkNy04M2JhLWQ2NTRlMDNlMzY1NnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBvmgFJJG+FS2h8pfXTijMKYvYTee1ITvfGL/xab8GtMaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggxj+m/LFpDE0xhKssmbU4Ku7q+jBtovTydxkR0Rv1q6+iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggvmN5wddtQZ42m7ubL8UBlntq2Jm+L+mbR2iWzlnw8nR0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQIhWnupXOC4TaKMJD97lPEOkPvfFFHrEoznTTUfZLKu1o4TwNaauWF6wCzqDf6Qsb7mmS3FpXqse2v53WYXlLoU=</c2pa:manifest></metadata></svg>
