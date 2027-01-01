@@ -1,4 +1,7 @@
 const KO = {
+  "It predicts cellular activity from compound structure, then computes how far the cell-growth signal (ERK) is suppressed under the drug and how widely cells differ. The predictor was validated with analogues held out and the simulator against a published model; only the link between the two has no experimental calibration, so it is reported as a range.": "화합물 구조로부터 세포 활성을 예측한 뒤, 약물 처리에 따른 세포 성장 신호(ERK) 억제 정도와 세포 간 편차를 계산합니다. 예측 모델은 유사 화합물 분리로, 시뮬레이터는 공개 모형 대조로 검증했으며, 두 요소를 연결하는 식만 실험 보정이 없어 범위로 보고합니다.",
+  "Built to find out why responses to the same drug differ between people and between cells, for the KRAS G12D mutation that occurs at high frequency across many cancers.": "여러 종류의 암에서 높은 빈도로 발생하는 KRAS G12D 변이를 대상으로, 동일 항암제에서도 사람 및 세포마다 반응이 다르게 나타나는 원인을 확인하기 위해 만들었습니다.",
+  "KRAS G12D activity prediction and MAPK signal simulation": "KRAS G12D 활성 예측과 MAPK 신호 시뮬레이션",
   "Every value passed between the prediction and the simulation is checked. If one check fails the whole result is discarded.": "예측과 시뮬레이션 사이를 오가는 값을 전부 검사함. 하나라도 어긋나면 결과 전체를 버림.",
   "Validation harness": "검증 하네스",
   "Enter a SMILES string and a dose and it runs cellular-activity RF → the bridge → MAPK ODE and Gillespie SSA, reporting the ERK response to the drug together with the spread between cells.": "SMILES와 농도를 입력하면 세포 활성 RF → 연결부 → MAPK ODE·Gillespie SSA를 거쳐, 약물에 대한 ERK 활성 반응과 세포 간 편차를 확인할 수 있습니다.",
